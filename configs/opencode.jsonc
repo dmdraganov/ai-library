@@ -1,0 +1,69 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "openai/gpt-6.2-sol",
+
+  "policies": [
+    {
+      "action": "skill.use",
+      "resource": "opencode",
+      "effect": "deny",
+    },
+    {
+      "action": "skill.use",
+      "resource": "report",
+      "effect": "deny",
+    },
+  ],
+
+  "mcp": {
+    "servers": {
+      "serena": {
+        "type": "local",
+        "command": [
+          "serena",
+          "start-mcp-server",
+          "--context=codex",
+          "--project-from-cwd",
+          "--open-web-dashboard",
+          "False",
+        ],
+        "timeout": {
+          "startup": 40000,
+        },
+      },
+      "codebase-memory-mcp": {
+        "type": "local",
+        "command": ["codebase-memory-mcp"],
+      },
+    },
+  },
+
+  "websearch": {
+    "provider": "tinyfish",
+  },
+
+  "compaction": {
+    "auto": true,
+    "keep": {
+      "tokens": 15000,
+    },
+    "buffer": "15%",
+  },
+  "warming": false,
+
+  "experimental": {
+    "subagent_depth": 1,
+  },
+
+  "agents": {
+    "build": {
+      "model": "openai/gpt-6.2-sol#medium",
+    },
+    "plan": {
+      "model": "openai/gpt-6.2-sol#high",
+    },
+    "designer": {
+      "model": "openai/gpt-6.2-sol#high",
+    },
+  },
+}
