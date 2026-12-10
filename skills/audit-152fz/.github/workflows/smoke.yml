@@ -1,0 +1,28 @@
+name: smoke
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  analyze-page:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Скрипт разбирает страницу и находит известные нарушения
+        run: |
+          python3 scripts/analyze_page.py evals/fixtures/okna-romashka-index.html --json /tmp/out.json > /tmp/report.md
+          grep -q 'ПРЕДНАЖАТ' /tmp/report.md
+          grep -q 'HubSpot' /tmp/report.md
+          grep -q 'подразумеваемого согласия' /tmp/report.md
+          python3 -c "
+          import json
+          d = json.load(open('/tmp/out.json'))[0]
+          assert any(cb['checked'] for f in d['forms'] for cb in f['checkboxes']), 'преднажатый чекбокс не найден'
+          assert any(e['jurisdiction'] == 'foreign' for e in d['external_resources']), 'зарубежные ресурсы не найдены'
+          assert d['implied_consent_phrases'], 'фраза подразумеваемого согласия не найдена'
+          print('ok')
+          "

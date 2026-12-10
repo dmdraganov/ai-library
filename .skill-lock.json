@@ -1,0 +1,136 @@
+{
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "fx",
+    "gemini-cli",
+    "github-copilot",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed"
+  ],
+  "skills": {
+    "agent-browser": {
+      "commit": "a542c248bd03f90d1b40062ebd93b022c5eb896b",
+      "installedAt": "2026-12-08T20:32:48.620Z",
+      "skillFolderHash": "d75a393c9a371295c6d6be46c34938e76ef21184",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
+      "updatedAt": "2026-12-08T20:32:48.620Z"
+    },
+    "coding-standards": {
+      "commit": "9344958c0c844ef3b80649d284454d2e74499ae5",
+      "installedAt": "2026-12-10T18:44:56.094Z",
+      "skillFolderHash": "f6af2c41d35d8e48ab7f0129e4dc856e6f17eba9",
+      "skillPath": "skills/coding-standards/SKILL.md",
+      "source": "iurysza/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/iurysza/agent-skills.git",
+      "updatedAt": "2026-12-10T18:44:56.094Z"
+    },
+    "design-critique": {
+      "commit": "7e25e66e87f64f9d3dea22198f9e29937e7c48f5",
+      "installedAt": "2026-12-08T20:36:53.808Z",
+      "skillFolderHash": "fbe7acc2e4cc3990813eb32a62e580e6caeca832",
+      "skillPath": "skills/design-critique/SKILL.md",
+      "source": "cuellarfr/design-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cuellarfr/design-skills.git",
+      "updatedAt": "2026-12-08T20:36:53.808Z"
+    },
+    "find-docs": {
+      "commit": "02e1bc114027159b90cdc106daf17b17babe87fc",
+      "installedAt": "2026-12-10T18:42:43.565Z",
+      "skillFolderHash": "146b79feebcd237647c93f0241e7ba9bee7813c9",
+      "skillPath": "skills/find-docs/SKILL.md",
+      "source": "upstash/context7",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/upstash/context7.git",
+      "updatedAt": "2026-12-10T18:42:43.565Z"
+    },
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "installedAt": "2026-12-10T18:36:32.268Z",
+      "pluginName": "example-skills",
+      "skillFolderHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-12-10T18:36:32.268Z"
+    },
+    "product-design-and-ux": {
+      "commit": "ecc06fc329f4000d56189d3b717a2ba3a88b4fbb",
+      "installedAt": "2026-12-08T20:36:39.349Z",
+      "pluginName": "product-design-and-ux",
+      "skillFolderHash": "3a21d1a4acf292e6cf1c9339b4fbb424dbf10ea3",
+      "skillPath": "product-design-and-ux/SKILL.md",
+      "source": "magnus919/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/magnus919/agent-skills.git",
+      "updatedAt": "2026-12-08T20:36:39.349Z"
+    },
+    "review-skill": {
+      "commit": "967cbea1a51e6b9387304e1e88ebf57151207c70",
+      "installedAt": "2026-12-10T17:57:12.328Z",
+      "skillFolderHash": "2ea2f35a419343a7de74fe73db314444f1c1450f",
+      "skillPath": "tools/review-skill/SKILL.md",
+      "source": "mongodb/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mongodb/agent-skills.git",
+      "updatedAt": "2026-12-10T17:57:12.328Z"
+    },
+    "tidy": {
+      "commit": "6e591042c56b80dab013822d4d17f4cb0d143dcc",
+      "installedAt": "2026-12-10T18:45:35.171Z",
+      "skillFolderHash": "10cf5bcfcdd151745202ec7cb02ad2396987a7f2",
+      "skillPath": "skills/tidy/SKILL.md",
+      "source": "mblode/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mblode/agent-skills.git",
+      "updatedAt": "2026-12-10T18:45:35.171Z"
+    },
+    "vercel-composition-patterns": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "installedAt": "2026-12-10T18:44:08.424Z",
+      "skillFolderHash": "bf90d0a4b83ea054653350f9c67f6de235d3a368",
+      "skillPath": "skills/composition-patterns/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "updatedAt": "2026-12-10T18:44:08.424Z"
+    },
+    "vercel-react-best-practices": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "installedAt": "2026-12-10T18:45:07.699Z",
+      "skillFolderHash": "343db72180d05814949fef7d46be96b5c6ee86b3",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "updatedAt": "2026-12-10T18:45:07.699Z"
+    },
+    "web-design-guidelines": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "installedAt": "2026-10-09T16:21:29.831Z",
+      "skillFolderHash": "8ff770c9b25b9fdb5a97503fc98d86b723813031",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "updatedAt": "2026-12-10T18:34:46.526Z"
+    }
+  },
+  "version": 3
+}
