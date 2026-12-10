@@ -91,6 +91,16 @@
       "sourceUrl": "https://github.com/mongodb/agent-skills.git",
       "updatedAt": "2026-12-10T17:57:12.328Z"
     },
+    "seo": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "installedAt": "2026-12-10T19:53:33.677Z",
+      "skillFolderHash": "da1d9c981518b28eded931b8680c2e4c631740af",
+      "skillPath": "skills/seo/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills.git",
+      "updatedAt": "2026-12-10T19:53:33.677Z"
+    },
     "tidy": {
       "commit": "6e591042c56b80dab013822d4d17f4cb0d143dcc",
       "installedAt": "2026-12-10T18:45:35.171Z",
