@@ -35,6 +35,10 @@
         "type": "local",
         "command": ["codebase-memory-mcp"],
       },
+      "context7": {
+        "type": "remote",
+        "url": "https://mcp.context7.com/mcp",
+      },
     },
   },
 
@@ -53,17 +57,6 @@
 
   "experimental": {
     "subagent_depth": 1,
-  },
-
-  "agents": {
-    "build": {
-      "model": "openai/gpt-6.2-sol#medium",
-    },
-    "plan": {
-      "model": "openai/gpt-6.2-sol#high",
-    },
-    "designer": {
-      "model": "openai/gpt-6.2-sol#high",
-    },
+    "mcp_apps": true,
   },
 }
